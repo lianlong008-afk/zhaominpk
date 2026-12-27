@@ -1,0 +1,9 @@
+node_modules/
+output/
+dist/
+.env*
+*.log
+test-results/
+playwright-report/
+.DS_Store
+Thumbs.db

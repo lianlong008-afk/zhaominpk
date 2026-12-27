@@ -1,0 +1,14 @@
+{
+  "name": "up-brawl",
+  "version": "18.0.0",
+  "private": true,
+  "description": "UP主大乱斗 · 极限反击，离线 3D 平台格斗游戏",
+  "scripts": {
+    "build": "node tools/brawl-pack.mjs",
+    "start": "node tools/brawl-pack.mjs && node tools/brawl-serve.mjs",
+    "test": "node --test tools/brawl-*.test.cjs tools/brawl-art.test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.61.1"
+  }
+}
