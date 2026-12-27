@@ -1,0 +1,68 @@
+/* The main menu retains both UP line-ups. The new challenge sits between
+   the main brawl and the local play and practice buttons. */
+.home .modes{top:498px}
+.modes .jumbo{height:91px;font-size:46px}
+.modes>div{margin-top:21px;gap:18px}
+.modes .white{height:66px;font-size:29px}
+.boss-entry{width:100%;height:76px;position:relative;font-weight:1000;color:white;isolation:isolate;transform:skew(-7deg);margin-top:24px;border:5px solid var(--ink);border-radius:16px;box-shadow:inset 0 -6px #02285d,0 6px var(--ink),0 0 0 3px white;overflow:hidden;background:linear-gradient(111deg,#007fca,#06255e 49%,#121740 75%,#197eb2);font-size:35px;gap:19px;padding-left:100px}
+.boss-entry:before,.boss-skill:before{content:'';position:absolute;inset:0;z-index:-1;background:repeating-conic-gradient(from 27deg at 17% 55%,#42eeff55 0deg 2deg,transparent 2.6deg 9deg);mask-image:linear-gradient(to right,#000,transparent 66%)}
+.boss-entry img{position:absolute;width:100px;left:22px;top:-26px;transform:skew(7deg);filter:drop-shadow(0 0 5px #13d7ff)}
+.boss-entry b{font:italic 1000 35px "Arial Black","Microsoft YaHei",sans-serif;color:#bdfaff;letter-spacing:-1px;text-shadow:0 4px 0 #021537}
+.boss-entry span{color:#ffde38;letter-spacing:3px;-webkit-text-stroke:1.1px}
+.boss-entry svg{width:28px}
+.boss-entry:hover{translate:0 -3px;filter:brightness(1.2)}
+.pickbar .boss-pick{color:#e6ffff;background:linear-gradient(135deg,#0cb5d8,#08437d 64%);padding-left:52px;position:relative}
+.boss-pick img{position:absolute;left:-6px;top:-9px;height:54px;transform:skew(7deg);filter:drop-shadow(1px 3px 0 #003966)}
+.boss-pick.picked{color:var(--navy);background:var(--yellow)}
+.swap-link{background:#ffde32;box-shadow:0 4px var(--ink);border:4px solid var(--ink);border-radius:9px;padding:4px 11px;gap:5px;font-size:23px;font-weight:900}
+.fight .swap-now{height:52px;font-size:22px;color:#81f4ff;padding:0 14px}
+.zhao-art{background:#f4f3f8;overflow:hidden}
+.zhao-art.sheet2{background:#b3afb2}
+.zhao-art svg{width:100%;height:100%}
+.boss-print{max-width:1080px}
+.turnaround{height:644px;margin:0 auto;border:4px solid var(--ink);border-radius:14px}
+#scene.boss{background-position:center;background-size:cover;color:white}
+#scene.boss:before{background:none}
+.boss header h1{font:italic 1000 56px "Arial Black","Microsoft YaHei",sans-serif;letter-spacing:2px;color:#fff7bb;-webkit-text-stroke:13px #071631;text-shadow:0 7px #071631,0 10px #158cbb}
+.boss-stage{position:absolute;left:8px;top:25px;width:780px;height:647px;pointer-events:none}
+.boss-stage canvas,.boss-fallback{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(2px 1px 2px #b8ffff) drop-shadow(9px 12px 13px #00133370)}
+.boss-stage:before{content:'';position:absolute;width:475px;height:68px;bottom:0;left:145px;background:radial-gradient(ellipse,#010d23ed,#0b112e99 42%,transparent 71%)}
+.boss-stage.closeup{mask-image:linear-gradient(black 0 86%,transparent);overflow:hidden}
+.boss-stage.closeup .boss-fallback{transform-origin:50% 17%;transform:scale(1.77)}
+.boss-stage.closeup:before{display:none}
+.model-tools{position:absolute;left:26px;bottom:77px;width:718px;display:flex;align-items:center;justify-content:center;gap:18px}
+.model-tools .dark{height:57px;font-size:23px;padding:0 17px;gap:8px}
+.model-tools .demo-trigger,.model-tools .dark[aria-pressed=true]{background:linear-gradient(150deg,#096db2,#10356b 81%)}
+.model-tools svg{color:#75efff}
+.boss-info{position:absolute;width:754px;left:782px;top:130px}
+.boss-name,.boss-nav,.wear-title,.boss-note{display:flex;align-items:center}
+.boss-name{gap:25px;min-height:85px}
+.boss-name h2{font:1000 76px/1.1 "Microsoft YaHei",sans-serif;transform:skew(-9deg);letter-spacing:7px;-webkit-text-stroke:2px;text-shadow:0 6px #061229,0 9px #0499bb}
+.boss-name strong{border-left:4px solid #67ebff;padding-left:21px;font-size:30px;letter-spacing:3px;line-height:33px}
+.boss-name span{margin-left:auto;color:#95f6ff;font-size:24px;font-weight:900;border:2px solid #74e9fe75;padding:7px 19px;border-radius:8px;background:#041939ab;transform:skew(-7deg)}
+.boss-skill{position:relative;isolation:isolate;display:flex;height:161px;width:100%;margin:23px 0 24px;border:4px solid #75f4ff;transform:skew(-5deg);border-radius:18px;background:radial-gradient(ellipse at 0% 50%,#5bdeff,#057ccf 27%,#041d51 57%,#081941 89%);box-shadow:0 5px #071431,0 0 0 4px #041831,inset 0 -6px #145887;overflow:hidden;padding:0 21px 0 220px;justify-content:space-between}
+.boss-impact{position:absolute;width:298px;left:-11px;top:-12px;transform:skew(5deg);filter:drop-shadow(0 0 7px #23fcff)}
+.ult-word{position:relative;display:grid;place-items:center;transform:skew(5deg);margin-top:-5px}
+.ult-word img{width:312px;filter:drop-shadow(2px 4px 2px #020b18)}
+.ult-word b{font-size:21px;font-weight:900;color:#e3feff;letter-spacing:1px;line-height:34px}
+.ult-watch{display:flex;gap:8px;align-items:center;font-weight:900;font-size:23px;color:#082242;background:#9af3ff;border-radius:8px;box-shadow:0 5px #0875ae;padding:9px 15px}
+.ult-watch svg{width:19px}
+.wear-title{gap:18px;font-weight:900;margin-bottom:16px}
+.wear-title b{font-size:26px;letter-spacing:2px}
+.wear-title span{order:2;color:#84f3ff;font:italic 900 22px Arial,sans-serif}
+.wear-title:after{content:'';flex:1;height:2px;background:linear-gradient(90deg,#8adffb99,#66ccfd44)}
+.outfits{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.outfit{position:relative;height:226px;display:flex;flex-direction:column;gap:0;overflow:hidden;border:3px solid #e1f0ff;border-radius:12px;box-shadow:0 5px #031732,0 0 0 3px #09112c;background:var(--swatch)}
+.outfit .skin-ref{width:100%;flex:1;min-height:0}
+.outfit i,.outfit span{position:absolute;top:0;left:0;background:var(--swatch);min-width:38px;padding:3px 6px 5px 4px;border-radius:0 0 9px 0;font:italic 900 20px Arial,sans-serif}
+.outfit span{left:auto;right:0;border-radius:0 0 0 10px;min-width:26px;padding:3px}
+.outfit b{font-size:21px;line-height:39px;width:100%;font-weight:900}
+.outfit.selected{border-color:#ffe13f;box-shadow:0 0 0 3px #ffe13f,0 7px #051133;translate:0 -3px}
+.outfit.selected :is(b,i,span){color:var(--ink);background:#ffe13f}
+.outfit:hover:not(.selected){translate:0 -5px}
+.boss-note{font-size:21px;font-weight:700;gap:9px;color:#e6f7ff;line-height:34px;margin:22px 0 21px;text-shadow:0 2px 2px #001232,0 0 5px #001232}
+.boss-note svg{color:var(--yellow)}
+.boss-nav{gap:24px;justify-content:flex-end;padding:0 4px}
+.boss-nav button{height:81px;font-size:30px;min-width:302px}
+.boss-nav .gold{flex:1;font-size:36px;letter-spacing:2px;color:#071b3b}
+.boss-nav .white svg{color:#0078cb}

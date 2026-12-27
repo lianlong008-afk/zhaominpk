@@ -1,0 +1,39 @@
+.modal.lesson{width:1260px;padding:31px 40px 38px}
+.lesson-layout{display:grid;grid-template-columns:360px 1fr;gap:27px}
+.lesson-layout aside{position:relative;border:5px solid var(--ink);background:linear-gradient(145deg,var(--tint),#253d96 70%,#101539);border-radius:18px;overflow:hidden;color:white}
+.lesson-layout aside:before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 5deg at 50% 37%,transparent 0 9deg,#fff2 9deg 12deg),radial-gradient(#0a21404d 1px,transparent 2px) 0 0/8px 8px}
+.lesson-layout aside :is(img,canvas){position:absolute;left:50%;top:8px;height:325px;transform:translateX(-50%);filter:drop-shadow(0 5px 3px #050c49a6)}
+.lesson-layout aside canvas{height:390px;left:56%;top:15px}
+.lesson-layout aside>div{position:absolute;inset:auto 0 0;background:linear-gradient(transparent,#101435 22%);padding:52px 21px 25px}
+.lesson-layout aside small{font-size:24px;font-weight:900}
+.lesson-layout aside strong{display:block;color:#ffe120;font:italic 1000 70px/1.15 Arial,sans-serif}
+.lesson-layout aside strong i{color:white;font-size:38px}
+.lesson-track{display:flex;gap:6px;margin-top:14px;transform:skew(-12deg)}
+.lesson-track i{background:#494f73;height:11px;flex:1}
+.lesson-track i.passed{background:#ffda13}
+.lesson-grid{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:103px;gap:17px}
+.lesson-grid button{position:relative;background:#fff;box-shadow:0 4px var(--ink);border:4px solid var(--ink);border-radius:15px;text-align:left;justify-content:start;gap:17px;padding:0 15px}
+.lesson-grid button span{font-size:29px;font-weight:900;line-height:1.3}
+.lesson-grid button small{display:block;color:#354575;font-size:20px;font-weight:600;margin-top:4px}
+.lesson-grid button em{background:var(--ink);color:#fff;border-radius:8px;font:italic 900 28px/54px Arial,sans-serif;text-align:center;width:54px;transform:skew(-6deg)}
+.lesson-grid button svg{margin-left:auto;font-size:26px}
+.modal.lesson:has(.advanced){width:1340px}
+.lesson-grid.advanced{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:93px;gap:15px}
+.lesson-grid.advanced button{grid-column:span 3}
+.lesson-grid.advanced .branch{grid-column:span 2;padding:0 10px;gap:10px}
+.lesson-grid.advanced .branch:not(.passed,.current,:hover){background:linear-gradient(130deg,#e1f5ff,#f3ebff)}
+.lesson-grid.advanced .branch em{background:linear-gradient(135deg,#8a37d5,#352299);width:46px;font-size:25px;line-height:49px}
+.lesson-grid.advanced .branch span{font-size:26px}
+.lesson-grid.advanced .branch small{font:900 19px/1.3 "Microsoft YaHei","PingFang SC",sans-serif}
+.lesson-grid.advanced .branch svg{font-size:21px}
+.lesson-grid.advanced:has([data-course="11"]){grid-auto-rows:80px;gap:12px}
+.lesson-grid.advanced [data-course="11"].branch{grid-column:span 6;padding:0 17px;gap:16px}
+.lesson-grid.advanced [data-course="11"].branch:not(.passed,.current,:hover){background:linear-gradient(118deg,#92f9ff,#eefcff)}
+.lesson-grid.advanced [data-course="11"].branch em{background:#0c4769}
+.lesson-grid.advanced [data-course="11"].branch small{display:inline;margin-left:26px;font-size:22px}
+.lesson-grid button.passed{background:#dbfbf4}
+.lesson-grid button.passed svg{color:#007451}
+.lesson-grid button.current,.lesson-grid button:hover{background:#ffdf30}
+.lesson-footer{display:flex;align-items:center;gap:22px;margin-top:33px}
+.lesson-footer strong{margin-right:auto;font-size:23px;color:#304062}
+.lesson-footer .gold{min-width:255px}

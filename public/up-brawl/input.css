@@ -1,0 +1,67 @@
+#touch {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  touch-action: none;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+#touch[hidden] { display: none !important; }
+#touch button[data-input] {
+  all: unset;
+  --fill: #182756;
+  --size: 106px;
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  display: grid;
+  place-items: center;
+  width: var(--size);
+  height: var(--size);
+  box-sizing: border-box;
+  border: 5px solid #0a1533;
+  border-radius: 50%;
+  color: var(--touch-ink, white);
+  background: linear-gradient(145deg, #ffffff33, transparent 55%), var(--fill);
+  box-shadow: 0 5px 0 #0a1533, inset 0 0 0 3px #ffffff9c, 0 0 0 3px #ffffff9c;
+  font: 900 italic 30px/1 'Microsoft YaHei', 'PingFang SC', sans-serif;
+  -webkit-text-stroke: 1px currentColor;
+  opacity: .76;
+  pointer-events: auto;
+  touch-action: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 60ms, opacity 60ms;
+}
+#touch button[data-input]::before, #touch button[data-input]::after { content: none; }
+#touch button[data-input].held {
+  opacity: 1;
+  transform: translateY(5px) scale(.96);
+  box-shadow: 0 0 0 5px #fff, inset 0 0 0 4px #ffffff77;
+  filter: brightness(1.18);
+}
+#touch button[data-input] svg { width: 67%; height: 67%; pointer-events: none; }
+#touch button[data-input="left"] svg { transform: rotate(180deg); }
+#touch button[data-input="down"] svg { transform: rotate(90deg); }
+#touch button[data-input="left"] { --x: 40px; --y: 702px; --size: 128px; }
+#touch button[data-input="right"] { --x: 290px; --y: 702px; --size: 128px; }
+#touch button[data-input="down"] { --x: 170px; --y: 757px; --size: 118px; }
+#touch button[data-input="up"] { --x: 1442px; --y: 721px; --size: 128px; --fill: #146de2; }
+#touch button[data-input="attack"] { --x: 1293px; --y: 742px; --size: 136px; --fill: #ff3156; font-size: 36px; }
+#touch button[data-input="special"] { --x: 1346px; --y: 608px; --size: 116px; --fill: #793bf8; }
+#touch button[data-input="dodge"] { --x: 1228px; --y: 621px; }
+#touch button[data-input="dodge"].rest {
+  background: radial-gradient(closest-side,#112049 82%,transparent 84%),conic-gradient(#41496b var(--rest),#5ceaef 0);
+  color:#c0c7e2;
+}
+#touch button[data-input="attack"].reply {
+  --fill: #6afcff;
+  --touch-ink:#0b1435;
+  box-shadow: 0 0 0 5px white,0 0 28px 10px #0ff9;
+  opacity:1;
+}
+#touch button[data-input="heavy"] { --x: 1109px; --y: 613px; --size: 106px; --fill: #c4450b; }
+#touch button[data-input="interact"] { --x: 1475px; --y: 600px; --fill: #00796e; }
+#touch button[data-input="ult"] { --x: 1164px; --y: 751px; --fill: #ffce13; --touch-ink: #161737; }

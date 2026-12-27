@@ -1,0 +1,16 @@
+#scene.fight #timeline{position:absolute;left:923px;top:17px;width:421px;height:67px;display:grid;grid-template-columns:57px minmax(0,1fr) 57px;align-items:center;gap:9px;border-radius:15px;border:3px solid #fffde9;box-shadow:0 0 0 3px var(--ink),0 6px 0 var(--ink);background:#0c163c;color:white;pointer-events:auto}
+#scene.fight #timeline:empty,#game.awakening #timeline{visibility:hidden}
+#timeline button{background:#213269;color:#fff9e9;border-radius:10px;font-size:27px;height:100%}
+#timeline button:hover,#timeline button:focus-visible{background:#1b60c4;color:#ffed68}
+#timeline .tape-scrub{display:flex;justify-content:space-between;height:100%;position:relative;cursor:pointer;touch-action:none;padding-top:4px;font-size:20px;font-weight:900;line-height:1.45}
+#timeline .tape-scrub:focus-visible{outline:3px solid #fff088;outline-offset:3px}
+#timeline b{font-variant-numeric:tabular-nums;white-space:nowrap}
+#timeline span{white-space:nowrap;color:#71eaff;font-size:19px}
+#timeline span.ko{color:#ffd758}
+#timeline .tape-line{position:absolute;left:0;right:0;bottom:12px;border-radius:4px;height:8px;background:linear-gradient(to right,#36d6fc var(--played),#465176 var(--played))}
+#timeline .tape-line:after,#timeline i{position:absolute;top:50%;transform:translate(-50%,-50%);border:2px solid #0b1532;border-radius:50%}
+#timeline .tape-line:after{content:'';width:14px;height:14px;left:var(--played);background:white;box-shadow:0 0 7px #39efff}
+#timeline i{width:11px;height:17px;border-radius:3px;background:#76fcff}
+#timeline i.ko{background:#ffd825}
+#timeline i.reply{background:#92ff98}
+#timeline span.reply{color:#92ff98}
